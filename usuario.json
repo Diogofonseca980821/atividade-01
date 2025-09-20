@@ -1,0 +1,33 @@
+[
+    {
+        "id":230,
+        "nome": "Samuel",
+        "email": "brunoalcantra100@hotmail.com"
+    },
+
+    {
+        "id":120,
+        "nome": "leticia",
+        "email": "leticiaclemente240@gmail.com"
+    },
+    
+    {
+        "id" :405,
+         "nome": "adolfhitlher",
+        "email": "adolfhitler1981@gmail.com"
+    },
+
+    {
+         "id":777,
+        "nome": "matue",
+        "email": "mateusmatue100@gmail.com"
+    },
+
+    {
+        "id": 400,
+        "nome": "luva de pedreiro",
+        "email": "cristianoronaldo230@gmail.com"
+    }
+
+
+]
